@@ -1,4 +1,4 @@
-# 启动相图导读（工作副本：E:\Vibe_coding\PhaseDiagramTutor）
+# 启动相图导读（工作副本：E:\Vibe_coding\03_Mechanics_Thermo_Materials\03_Thermo_Alloy_Design\PhaseDiagramTutor）
 $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $Root
 if (-not (Test-Path ".\.venv\Scripts\python.exe")) {

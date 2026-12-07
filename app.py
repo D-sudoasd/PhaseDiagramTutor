@@ -6,17 +6,17 @@ import sys
 from html import escape
 from pathlib import Path
 
+import streamlit as st
+
 ROOT = Path(__file__).resolve().parent
 src = ROOT / "src"
 if str(src) not in sys.path:
     sys.path.insert(0, str(src))
 
-import streamlit as st
-
-from phase_tutor.diagrams.registry import all_diagrams, get_diagram
-from phase_tutor.figure import build_figure, point_from_plotly_select
-from phase_tutor.interpreter import interpret, walk_isopleth
-from phase_tutor.readout import (
+from phase_tutor.diagrams.registry import all_diagrams, get_diagram  # noqa: E402
+from phase_tutor.figure import build_figure, point_from_plotly_select  # noqa: E402
+from phase_tutor.interpreter import interpret, walk_isopleth  # noqa: E402
+from phase_tutor.readout import (  # noqa: E402
     cooling_jump_temperature,
     cooling_step_labels,
     current_cooling_index,
@@ -24,8 +24,8 @@ from phase_tutor.readout import (
     format_isopleth_text,
     format_readout_text,
 )
-from phase_tutor.tutorial import STEPS, get_step, initial_controls
-from phase_tutor.ui_shell import (
+from phase_tutor.tutorial import STEPS, get_step, initial_controls  # noqa: E402
+from phase_tutor.ui_shell import (  # noqa: E402
     SHELL_CSS,
     cooling_timeline_html,
     coord_hud_html,

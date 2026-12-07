@@ -10,10 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from phase_tutor.diagrams.registry import get_diagram
-from phase_tutor.figure import build_figure, figure_to_json
-from phase_tutor.interpreter import interpret
-from phase_tutor.readout import format_readout_text
+from phase_tutor.diagrams.registry import get_diagram  # noqa: E402
+from phase_tutor.figure import build_figure, figure_to_json  # noqa: E402
+from phase_tutor.interpreter import interpret  # noqa: E402
+from phase_tutor.readout import format_readout_text  # noqa: E402
 
 
 def dump_one(diagram_id: str, x: float, T: float, json_path: Path, txt_path: Path) -> None:
